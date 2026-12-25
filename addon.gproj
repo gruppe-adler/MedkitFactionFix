@@ -1,0 +1,8 @@
+GameProject {
+ ID "GRAD-MedkitFactionFix"
+ GUID "7BE839119362CA4F"
+ TITLE "GRAD Medkit Faction Fix"
+ Dependencies {
+  "58D0FB3206B6F859"
+ }
+}
