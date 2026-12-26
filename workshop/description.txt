@@ -1,0 +1,34 @@
+Move medical kits and other supply items in your inventory, even if they belong to another faction. In the unmodded game, such a kit is stuck: it snaps back when you drag it to a quick slot or another container.
+
+
+WHEN THIS HELPS
+
+The game only has medical kits for the US, the USSR and FIA, and you can only drag a kit of your own faction. This causes problems when:
+
+- Your faction has no medical kit of its own, for example the RHS factions
+- You got the kit of another faction from a custom loadout, an arsenal or another player
+
+
+HOW IT WORKS
+
+A supply item gets your faction as soon as it enters your inventory. After that, you can move it like any other item.
+
+- Works for items from the ground, other players, bodies, vehicles, loadouts and arsenals
+- Works for any faction
+
+
+GOOD TO KNOW
+
+- Both the server and the players need the mod. Players download it when they join.
+- In PvP, a kit you take from the enemy becomes yours, so you can use it.
+- Items in vehicles, crates and arsenals keep their faction until a player takes them.
+- If your character changes faction, the items you already carry keep the old one.
+- Other items, such as bandages and weapons, are not changed.
+- Tested with ACE Medical and the 2HGZ Loadout Manager and AutoArsenal.
+- No settings, no dependencies.
+
+
+LINKS
+
+GitHub: https://github.com/gruppe-adler/MedkitFactionFix
+Gruppe Adler, a German Arma community: https://gruppe-adler.de

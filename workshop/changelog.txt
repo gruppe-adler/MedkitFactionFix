@@ -1,0 +1,6 @@
+1.0.2
+- Corrected the project name.
+
+1.0.1
+- Works on any server now. COALITION Lobby is no longer required, it has its own fix.
+- Renamed from "COA Medkit Faction Fix".
